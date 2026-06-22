@@ -1,0 +1,99 @@
+{
+  "topicos": [
+    {
+      "categoria": "Reserva de Emergência",
+      "conteudo": "A reserva de emergência é um montante financeiro guardado para cobrir despesas imprevistas (como perda de emprego, problemas de saúde ou consertos urgentes). Para assalariados, recomenda-se acumular o equivalente a 6 meses de gastos mensais. Para autônomos ou freelancers, o ideal é ter de 9 a 12 meses de despesas cobertas. O dinheiro deve ser mantido em investimentos seguros de liquidez diária, como Tesouro Selic ou CDB de liquidez diária rende 100% do CDI.",
+      "exemplos": [
+        "Como calcular a reserva de emergência?",
+        "Quanto devo guardar para emergências?",
+        "Onde investir a reserva de emergência?"
+      ],
+      "palavras_chave": [
+        "reserva",
+        "emergencia",
+        "emergência",
+        "imprevisto",
+        "liquidez",
+        "selic",
+        "cdi",
+        "quanto guardar"
+      ]
+    },
+    {
+      "categoria": "Orçamento e Regra 50/30/20",
+      "conteudo": "A regra 50/30/20 é um método simples de organização financeira. Divida sua renda líquida mensal em três categorias: 50% para Necessidades Essenciais (aluguel, alimentação, saúde, contas básicas); 30% para Desejos Pessoais (lazer, jantares fora, hobbies, compras); e 20% para Poupança e Investimentos (ou pagamento de dívidas). Isso ajuda a equilibrar o padrão de vida presente com o futuro.",
+      "exemplos": [
+        "O que é a regra 50/30/20?",
+        "Como dividir meu salário?",
+        "Como organizar minhas despesas?"
+      ],
+      "palavras_chave": [
+        "regra 50/30/20",
+        "orçamento",
+        "orcamento",
+        "dividir",
+        "salario",
+        "gastar",
+        "despesas",
+        "organizar"
+      ]
+    },
+    {
+      "categoria": "Investimentos em Renda Fixa",
+      "conteudo": "A Renda Fixa engloba investimentos onde as regras de rendimento são definidas no momento da aplicação. Os principais títulos são: 1. Tesouro Direto (emprestar dinheiro para o Governo Federal, muito seguro); 2. CDB (Certificado de Depósito Bancário, emitido por bancos e protegido pelo FGC); 3. LCI e LCA (títulos isentos de Imposto de Renda voltados aos setores imobiliário e do agronegócio). Eles podem ser prefixados (taxa fixa) ou pós-fixados (atrelados à inflação como IPCA ou aos juros como a taxa SELIC).",
+      "exemplos": [
+        "O que é renda fixa?",
+        "Qual a diferença de CDB e Tesouro Selic?",
+        "O que são LCI e LCA?"
+      ],
+      "palavras_chave": [
+        "renda fixa",
+        "cdb",
+        "tesouro",
+        "lci",
+        "lca",
+        "investir",
+        "prefixado",
+        "pos-fixado",
+        "fgc"
+      ]
+    },
+    {
+      "categoria": "Gestão de Dívidas",
+      "conteudo": "Para sair das dívidas, siga este passo a passo: 1. Faça um levantamento completo de tudo o que deve, anotando os juros de cada dívida; 2. Priorize o pagamento das dívidas com juros mais altos (como cartão de crédito e cheque especial); 3. Corte despesas supérfluas para liberar margem no orçamento; 4. Busque renegociar a dívida diretamente com o credor ou em feirões do Serasa/Consumidor.gov.br para obter descontos no montante e redução de juros.",
+      "exemplos": [
+        "Como sair das dividas?",
+        "Qual divida pagar primeiro?",
+        "Como renegociar divida?"
+      ],
+      "palavras_chave": [
+        "divida",
+        "dívidas",
+        "cartao",
+        "juros",
+        "renegociar",
+        "limpar nome",
+        "serasa",
+        "cheque especial"
+      ]
+    },
+    {
+      "categoria": "Poupança e Inflação",
+      "conteudo": "Embora a caderneta de poupança seja o investimento mais conhecido no Brasil, ela frequentemente perde para a inflação (IPCA), o que significa que seu dinheiro perde poder de compra ao longo do tempo. Atualmente, a poupança rende 0,5% ao mês + Taxa Referencial (TR) quando a taxa Selic está acima de 8,5% ao ano. Se a Selic estiver igual ou abaixo de 8,5%, a poupança rende apenas 70% da Selic + TR. Investimentos de baixo risco como CDB 100% CDI ou Tesouro Selic são alternativas superiores com rendimentos melhores.",
+      "exemplos": [
+        "A poupança vale a pena?",
+        "Quanto rende a poupança?",
+        "Por que a poupança perde para a inflação?"
+      ],
+      "palavras_chave": [
+        "poupança",
+        "poupanca",
+        "inflacao",
+        "inflação",
+        "render",
+        "poder de compra",
+        "ipca"
+      ]
+    }
+  ]
+}

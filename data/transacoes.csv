@@ -1,0 +1,10 @@
+data,descricao,categoria,valor,tipo
+2026-06-01,Salário,receita,5000.00,entrada
+2026-06-02,Aluguel,moradia,1200.00,saida
+2026-06-03,Supermercado,alimentacao,600.00,saida
+2026-06-05,Luz e Internet,contas,250.00,saida
+2026-06-07,Farmácia,saude,150.00,saida
+2026-06-10,Netflix e Spotify,lazer,70.00,saida
+2026-06-12,Restaurante,lazer,400.00,saida
+2026-06-15,Compras de Roupas,lazer,300.00,saida
+2026-06-20,Aporte Reserva Selic,investimento,1000.00,saida
